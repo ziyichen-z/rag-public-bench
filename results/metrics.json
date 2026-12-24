@@ -1,0 +1,83 @@
+{
+  "queries": 2000,
+  "systems": {
+    "dense": {
+      "ndcg@10": 84.04,
+      "recall@10": 86.35,
+      "mrr@10": 90.75,
+      "hit@5": 96.05,
+      "ndcg@10_ci95": [
+        83.06,
+        85.02
+      ],
+      "empty": 0
+    },
+    "bm25": {
+      "ndcg@10": 60.44,
+      "recall@10": 61.49,
+      "mrr@10": 74.9,
+      "hit@5": 85.6,
+      "ndcg@10_ci95": [
+        59.02,
+        61.85
+      ],
+      "empty": 0
+    },
+    "hybrid": {
+      "ndcg@10": 75.27,
+      "recall@10": 76.61,
+      "mrr@10": 86.28,
+      "hit@5": 92.9,
+      "ndcg@10_ci95": [
+        74.08,
+        76.49
+      ],
+      "empty": 0
+    },
+    "pipeline": {
+      "ndcg@10": 70.61,
+      "recall@10": 71.58,
+      "mrr@10": 81.28,
+      "hit@5": 87.35,
+      "ndcg@10_ci95": [
+        69.21,
+        72.01
+      ],
+      "empty": 112
+    }
+  },
+  "differences_ndcg@10": {
+    "hybrid-dense": {
+      "mean": -8.77,
+      "ci95": [
+        -9.61,
+        -7.92
+      ],
+      "better": 392,
+      "worse": 1103
+    },
+    "hybrid-bm25": {
+      "mean": 14.83,
+      "ci95": [
+        14.07,
+        15.58
+      ],
+      "better": 1455,
+      "worse": 75
+    },
+    "pipeline-hybrid": {
+      "mean": -4.66,
+      "ci95": [
+        -5.51,
+        -3.87
+      ],
+      "better": 4,
+      "worse": 138
+    }
+  },
+  "published_ndcg@10": {
+    "dense": 84.03,
+    "hybrid": 84.52
+  },
+  "qrels_sha256": "b1573ee8cd66f33257e4260170b27a81207f3afaf46ae78de27355309e152b8d"
+}

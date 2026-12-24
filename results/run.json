@@ -1,0 +1,27 @@
+{
+  "started": "2026-12-24T02:04:24+00:00",
+  "finished": "2026-12-24T02:05:50+00:00",
+  "seconds": 85.8,
+  "protocol_sha256": "ec0831bd526b514fc09b1bc83e3281a876dc67d824fd3770ad79bb328427f19d",
+  "script_sha256": "affff4b355e6105b0eb667634042605b7416680a44cfbd476214877b56824697",
+  "project_code_sha256": "bfc9efecfb3976421ea7b7f64e3ef420d3b640cb5da643a51e193f8363d48e70",
+  "python": "3.14.4",
+  "numpy": "2.5.5",
+  "embedding": {
+    "model": "bge-m3:latest",
+    "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "ollama": "0.40.21",
+    "char_limit": 2000,
+    "over_limit": 898,
+    "seconds": 682.3,
+    "corpus_sha256": "5be1c65cccd26675a0a24ad37748a98195be1d1470faedfda2f374a6d3026ad8",
+    "queries_sha256": "183fc6bd4d103526176da91c240736f8083bb8dd0dac43489ce58d9791316260",
+    "shortened": 0
+  },
+  "runs_sha256": {
+    "dense": "a37dc34d6fb9b2a724e192b3aed8234d928f036efc572b3c4ea5bb59c9289a69",
+    "bm25": "c11b4a96d8362bf8a6d8f30a43592ec3a688cf202726a38a899f837226132377",
+    "hybrid": "e20e717fa4cfca12f0dd14d0a729ae133ea00639a8193cafd283872ad24e0914",
+    "pipeline": "acaef8627040083c9ea8a81fe474c77c8f24c9d9f148c88b420ab98c0a36dfa0"
+  }
+}

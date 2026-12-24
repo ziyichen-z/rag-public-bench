@@ -1,0 +1,21 @@
+{
+  "started": "2026-12-24T02:49:14+00:00",
+  "finished": "2026-12-24T02:55:44+00:00",
+  "seconds": 389.8,
+  "queries": 11406,
+  "protocol_sha256": "d3a0be2f298ffbf025ff5f6d1bcc0bb25665edb730e84ebe90325c4524e9de5d",
+  "fusion_sha256": "1a7da07185a71508a1859fb2ff9e7a1d96a3cca3a0f768d11c52239343482075",
+  "script_sha256": "04062f1aea37a86ed04bb445d54cf17757942948cda89d591d3af9004d15b0dd",
+  "project_code_sha256": "bfc9efecfb3976421ea7b7f64e3ef420d3b640cb5da643a51e193f8363d48e70",
+  "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "median_ms": {
+    "existing_fuse": 76.5,
+    "new_fuse": 81.2
+  },
+  "runs_sha256": {
+    "dense": "0dd37ab130ad63a8364dc4667bc06d7428323c66c8f392eda3de14bfa65f69b0",
+    "bm25": "86a852ff70dda8535e2cc99d5b2d92f920ab9ce9d297f6f8c10f5f8dde5c0ab9",
+    "hybrid": "2c791e995299d78628d6905f79143964e2f1414c5e2a158368a4ac8ee064384c",
+    "fused": "b3ccbb5956a1db0d1a917f9cf9ffe5bdbdeb5e813d77c88f878b1738d3b62c7e"
+  }
+}
