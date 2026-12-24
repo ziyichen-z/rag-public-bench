@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-24T04:18:42+00:00",
+  "finished": "2026-12-24T04:19:00+00:00",
+  "seconds": 18.5,
+  "queries": 2000,
+  "full_ranking_checks": 48,
+  "script_sha256": "ec3a92a337213a7caa18081390c3e77ac0a609ccb50b038ee6dbca95c602a7fe",
+  "fusion_sha256": {
+    "v2": "e9898a01cffc16b90302f8a8be24d71e1dc54457affb9d3737c2f1263852ad43",
+    "v3": "68dabbee87554eea54807d40bfc6c759158e3beb5996759510365f374b716010"
+  },
+  "protocol_sha256": "ed062d321587aaa6fadb6a886c463d61fae48cf13c3875a4eb5d39793885b13a",
+  "median_ms_full_ranking": {
+    "v2": 74.3,
+    "v3": 95.6
+  },
+  "project_code_sha256": "bfc9efecfb3976421ea7b7f64e3ef420d3b640cb5da643a51e193f8363d48e70",
+  "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "runs_sha256": {
+    "v2": "f25e8e07e5c79543f199991bcd7ed1f41ce85a489f51f040a6d80b3abaa8c8c6",
+    "v3": "03b1ed55f81772e6fcb5b5533e96c4bb88e6f8ea6334d855c55ea3940e7e50bb"
+  }
+}

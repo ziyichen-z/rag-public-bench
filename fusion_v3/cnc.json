@@ -1,0 +1,26 @@
+{
+  "before": {
+    "positive": 305,
+    "top5": 305,
+    "kept": 305,
+    "extra_kept": 0,
+    "mrr": 0.982,
+    "negative": 308,
+    "refused": 308
+  },
+  "after": {
+    "positive": 305,
+    "top5": 305,
+    "kept": 305,
+    "extra_kept": 0,
+    "mrr": 0.9869,
+    "negative": 308,
+    "refused": 308
+  },
+  "top5_lost": [],
+  "kept_lost": [],
+  "refusal_lost": [],
+  "first_target_up": 6,
+  "first_target_down": 3,
+  "passed": true
+}

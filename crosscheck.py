@@ -12,10 +12,13 @@ from pathlib import Path
 import pytrec_eval
 
 MEASURES = {"ndcg@10": "ndcg_cut_10", "recall@10": "recall_10", "mrr@10": "recip_rank"}
+# 结果目录、对照组排序所在目录、官方标注、排序文件的后缀
 JOBS = (
-    ("results", "data/duretrieval/qrels.tsv", ".trec"),
-    ("results/fusion/duretrieval", "data/duretrieval/qrels.tsv", ".trec.gz"),
-    ("results/fusion/t2-held", "data/t2retrieval/qrels.tsv", ".trec.gz"),
+    ("results", "results", "data/duretrieval/qrels.tsv", ".trec"),
+    ("results/fusion/duretrieval", "results/fusion/duretrieval", "data/duretrieval/qrels.tsv", ".trec.gz"),
+    ("results/fusion/t2-held", "results/fusion/t2-held", "data/t2retrieval/qrels.tsv", ".trec.gz"),
+    ("results/fusion_v3/duretrieval", "results/fusion/duretrieval", "data/duretrieval/qrels.tsv", ".trec.gz"),
+    ("results/fusion_v3/t2-held", "results/fusion/t2-held", "data/t2retrieval/qrels.tsv", ".trec.gz"),
 )
 
 
@@ -30,13 +33,16 @@ def read_run(path):
 
 def main():
     failed = False
-    for folder, labels, suffix in JOBS:
+    for folder, reference, labels, suffix in JOBS:
         folder, qrels = Path(folder), {}
         for line in Path(labels).read_text(encoding="utf-8").splitlines():
             query, key, value = line.split("\t")
             qrels.setdefault(query, {})[key] = int(value)
         published = json.loads((folder / "metrics.json").read_text(encoding="utf-8"))["systems"]
-        runs = {system: read_run(folder / "runs" / f"{system}{suffix}") for system in published}
+        runs = {}
+        for system in published:
+            own = folder / "runs" / f"{system}{suffix}"
+            runs[system] = read_run(own if own.exists() else Path(reference) / "runs" / own.name)
         # dense 对每题都有结果，它的题目就是全部题目。其他配置缺的题按 0 分计。
         questions = set(runs["dense"])
         judge = pytrec_eval.RelevanceEvaluator({q: qrels[q] for q in questions}, {"ndcg_cut.10", "recall.10", "recip_rank"})
